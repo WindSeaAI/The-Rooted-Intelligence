@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/1273392031.svg)](https://doi.org/10.5281/zenodo.22220782)
 # The Rooted Intelligence
 
 **The Rooted Intelligence: The Paradigm Revolution of Logographic AI**
